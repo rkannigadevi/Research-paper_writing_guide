@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResearchWrite - Master Your Research Paper</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">ResearchWrite<span></span></div>
+        <ul class="nav-links">
+            <li><a href="#title">Title</a></li>
+            <li><a href="#abstract">Abstract</a></li>
+            <li><a href="#introduction">Intro</a></li>
+            <li><a href="#methodology">Method</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#references">Refs</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </nav>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <nav class="side-nav">
+                <a href="#title" class="side-link">1. Title</a>
+                <a href="#abstract" class="side-link">2. Abstract</a>
+                <a href="#keywords" class="side-link">3. Keywords</a>
+                <a href="#introduction" class="side-link">4. Introduction</a>
+                <a href="#literature" class="side-link">5. Literature Survey</a>
+                <a href="#gap" class="side-link">6. Research Gap</a>
+                <a href="#problem" class="side-link">7. Problem Statement</a>
+                <a href="#objectives" class="side-link">8. Objectives</a>
+                <a href="#methodology" class="side-link">9. Methodology</a>
+                <a href="#experimentation" class="side-link">10. Experimentation</a>
+                <a href="#metrics" class="side-link">11. Metrics Evaluation</a>
+                <a href="#results" class="side-link">12. Result Analysis</a>
+                <a href="#conclusion" class="side-link">13. Conclusion</a>
+                <a href="#references" class="side-link">14. References</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header class="hero">
+                <h1>Guide to Writing a Research Paper</h1>
+                <p>An interactive journey through the components of a high-impact academic paper.</p>
+            </header>
+
+            <section id="title" class="section title-section">
+                <div class="section-badge">Section 01</div>
+                <h2>Title Selection</h2>
+                <div class="card">
+                    <p>A good title should be concise, descriptive, and contain the main keywords of your study.</p>
+                    <div class="example-box">
+                        <span class="label">Poor Title:</span>
+                        <p class="poor">Using AI for Crop Protection in Agriculture</p>
+                        <span class="label">Improved Title:</span>
+                        <p class="good">Deep Convolutional Neural Networks for Automated Detection of Maize Leaf
+                            Diseases in Tropical Climates</p>
+                    </div>
+                    <button class="info-btn"
+                        data-tooltip="A good title typically avoids filler words like 'A Study of' or 'Investigations on'.">Why
+                        this matters?</button>
+                </div>
+            </section>
+
+            <section id="abstract" class="section abstract-section">
+                <div class="section-badge">Section 02</div>
+                <h2>Abstract</h2>
+                <div class="card">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="sample">Sample Abstract</button>
+                        <button class="tab-btn" data-tab="purpose">Purpose</button>
+                    </div>
+                    <div class="tab-content active" id="sample">
+                        <p class="abstract-text">
+                            Crop diseases are a major threat to global food security. Traditional manual detection is
+                            slow and error-prone. This paper proposes a deep learning framework using EfficientNet-B0
+                            for rapid identification of maize diseases. We achieved 98.2% accuracy on the PlantVillage
+                            dataset. Our results demonstrate that the proposed model outperforms existing VGG16-based
+                            solutions by 4% while maintaining a lower computational footprint, making it suitable for
+                            mobile deployment in rural farming areas.
+                        </p>
+                    </div>
+                    <div class="tab-content" id="purpose">
+                        <ul>
+                            <li><strong>Summary:</strong> Provides a snapshot of the entire paper.</li>
+                            <li><strong>Motivation:</strong> Why is the problem important?</li>
+                            <li><strong>Methods:</strong> What did you do?</li>
+                            <li><strong>Results:</strong> What were the key findings?</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="keywords" class="section keywords-section">
+                <div class="section-badge">Section 03</div>
+                <h2>Keywords</h2>
+                <div class="card">
+                    <p>Keywords help other researchers find your work in academic databases.</p>
+                    <div class="keywords-selector">
+                        <span class="keyword-tag">Deep Learning</span>
+                        <span class="keyword-tag">Agriculture 4.0</span>
+                        <span class="keyword-tag">Crop Health</span>
+                        <span class="keyword-tag">Computer Vision</span>
+                        <span class="keyword-tag">EfficientNet</span>
+                    </div>
+                    <button class="info-btn"
+                        data-tooltip="Choose 5-8 terms that aren't already in your title to maximize searchability.">How
+                        to choose?</button>
+                </div>
+            </section>
+
+            <section id="introduction" class="section intro-section">
+                <div class="section-badge">Section 04</div>
+                <h2>Introduction</h2>
+                <div class="card">
+                    <div class="intro-grid">
+                        <div class="intro-part">
+                            <h3>Context</h3>
+                            <p>Agriculture accounts for 25% of the global GDP in many developing nations...</p>
+                        </div>
+                        <div class="intro-part">
+                            <h3>Motivation</h3>
+                            <p>Current methods rely on laboratory testing which takes 3-5 days...</p>
+                        </div>
+                        <div class="intro-part">
+                            <h3>Objective</h3>
+                            <p>This study aims to develop a real-time detection system using DNNs...</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="literature" class="section literature-section">
+                <div class="section-badge">Section 05</div>
+                <h2>Literature Survey</h2>
+                <div class="card">
+                    <div class="citation-text">
+                        <p>Several researchers have explored the use of machine learning for agricultural diagnostics.
+                            Smith et al. [1] proposed a random forest approach that achieved moderate success on
+                            small-scale datasets, but was <b>limited by its inability to generalize to unseen plant
+                                species</b>.
+                            However, the transition to deep learning showed significant improvements in feature
+                            extraction, as demonstrated by Zhang & Lee [2],
+                            who utilized VGG16 for multi-class leaf disease identification. Despite high accuracy,
+                            <b>the model suffered from high latency during inference</b>.
+                            More recently, Gupta et al. [3] emphasized the need for lightweight models for deployment in
+                            resource-constrained mobile environments, though <b>their approach lacked robustness under
+                                varying lighting conditions</b>.
+                        </p>
+                    </div>
+                    <table style="margin-top: 1.5rem;">
+                        <thead>
+                            <tr>
+                                <th>Author (Year)</th>
+                                <th>Method</th>
+                                <th>Outcome</th>
+                                <th>Limitations</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Smith et al. (2022) [1]</td>
+                                <td>Random Forest</td>
+                                <td>85% accuracy</td>
+                                <td>Low generalization; small dataset</td>
+                            </tr>
+                            <tr>
+                                <td>Zhang & Lee (2023) [2]</td>
+                                <td>VGG16 CNN</td>
+                                <td>92% accuracy</td>
+                                <td>High latency; heavy model</td>
+                            </tr>
+                            <tr>
+                                <td>Gupta et al. (2024) [3]</td>
+                                <td>Mobile Vision</td>
+                                <td>90% accuracy</td>
+                                <td>Sensitive to outdoor lighting</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="gap" class="section gap-section">
+                <div class="section-badge">Section 06</div>
+                <h2>Research Gap</h2>
+                <div class="card">
+                    <p>What is missing from previous studies?</p>
+                    <div class="gap-box">
+                        <p>While existing models achieve high accuracy, they are <strong>computationally heavy</strong>
+                            and <strong>lack robustness</strong> against varied lighting conditions in open fields.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="problem" class="section problem-section">
+                <div class="section-badge">Section 07</div>
+                <h2>Problem Statement</h2>
+                <div class="card">
+                    <div class="quote-box">
+                        "Development of a lightweight, high-performance deep learning model that can accurately identify
+                        maize diseases in diverse field conditions with sub-second latency."
+                    </div>
+                </div>
+            </section>
+
+            <section id="objectives" class="section objectives-section">
+                <div class="section-badge">Section 08</div>
+                <h2>Study Objectives</h2>
+                <div class="card">
+                    <ul class="smart-list">
+                        <li><span>Specific</span> Apply MobileNet-V3 for crop disease detection.</li>
+                        <li><span>Measurable</span> Achieve >95% F1-score.</li>
+                        <li><span>Achievable</span> Use Transfer Learning on existing datasets.</li>
+                        <li><span>Relevant</span> Focus on diseases affecting sub-Saharan Africa.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="methodology" class="section methodology-section">
+                <div class="section-badge">Section 09</div>
+                <h2>Methodology</h2>
+                <div class="card">
+                    <p>The core algorithm of the study. Click steps to see details.</p>
+                    <div class="algorithm-container">
+                        <div class="algo-step active" data-step="1">
+                            <div class="algo-title">1. Data Preprocessing</div>
+                            <div class="algo-detail">Resize images to 224x224 and normalize using ImageNet mean/standard
+                                deviation.</div>
+                        </div>
+                        <div class="algo-step" data-step="2">
+                            <div class="algo-title">2. Augmentation</div>
+                            <div class="algo-detail">Apply 45° rotation, horizontal flip, and brightness adjustments to
+                                avoid overfitting.</div>
+                        </div>
+                        <div class="algo-step" data-step="3">
+                            <div class="algo-title">3. Feature Extraction</div>
+                            <div class="algo-detail">Use 16 MBConv blocks from EfficientNet-B0 to extract high-level
+                                spatial features.</div>
+                        </div>
+                        <div class="algo-step" data-step="4">
+                            <div class="algo-title">4. Classification</div>
+                            <div class="algo-detail">Softmax layer outputs probability distribution across 10 disease
+                                categories.</div>
+                        </div>
+                    </div>
+
+                    <div class="pseudocode-container" style="margin-top: 2rem;">
+                        <span class="label">Algorithm Pseudocode</span>
+                        <pre class="pseudocode">
+ALGORITHM: Detection(X)
+INPUT: Image X ∈ ℝ^{H×W×C}
+OUTPUT: Class ŷ, Confidence s
+
+BEGIN
+  1. X' = (X - μ) / σ              // Normalization
+  2. F = ƒ_backbone(X'; Θ)        // Feature Mapping
+  3. v = Σ F_{i,j} / (H' × W')    // Global Average Pooling
+  4. P = σ(Wv + b)                 // Softmax Activation
+  5. ŷ = argmax(P_i)               // Class Prediction
+  6. s = max(P_i)                  // Probability Score
+  RETURN ŷ, s
+END
+                        </pre>
+                    </div>
+                </div>
+            </section>
+
+            <section id="experimentation" class="section experimentation-section">
+                <div class="section-badge">Section 10</div>
+                <h2>Experimentation</h2>
+                <div class="card">
+                    <div class="exp-details-grid">
+                        <div class="exp-block">
+                            <h3>Dataset Description</h3>
+                            <p>We utilized the <strong>PlantVillage dataset</strong>, specifically focusing on Maize
+                                (Corn) leaf images. The subset contains 22,806 images across 4 categories: Common Rust,
+                                Gray Leaf Spot, Northern Leaf Blight, and Healthy.</p>
+                        </div>
+
+                        <div class="exp-block">
+                            <h3>Data Preprocessing</h3>
+                            <ul>
+                                <li>Resizing: All images scaled to 224x224 pixels.</li>
+                                <li>Normalization: Pixel values scaled to [0,1].</li>
+                                <li>Augmentation: Rotation (20°), Zoom (0.2), and Horizontal Flip.</li>
+                            </ul>
+                        </div>
+
+                        <div class="exp-block">
+                            <h3>Hardware & Software</h3>
+                            <div class="spec-list">
+                                <p><strong>GPU:</strong> NVIDIA RTX 3060 (12GB VRAM)</p>
+                                <p><strong>CPU:</strong> AMD Ryzen 7 5800X</p>
+                                <p><strong>Framework:</strong> TensorFlow 2.15 / Keras</p>
+                                <p><strong>Environment:</strong> Python 3.10, CUDA 11.8</p>
+                            </div>
+                        </div>
+
+                        <div class="exp-block">
+                            <h3>Training Parameters</h3>
+                            <p>The model was trained for <strong>50 iterations (epochs)</strong> with early stopping. We
+                                used the <strong>Adam optimizer</strong> with a starting learning rate (α) of 0.001 and
+                                a batch size of 32.</p>
+                        </div>
+                    </div>
+
+                    <h3>Dataset Split</h3>
+                    <div class="exp-grid">
+                        <div class="stat-card">
+                            <span class="val">18,245</span>
+                            <span class="lbl">Training Images (80%)</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="val">4,561</span>
+                            <span class="lbl">Validation Images (20%)</span>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <span class="label">Sample Inference Results</span>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Image ID</th>
+                                    <th>True Label</th>
+                                    <th>Predicted Class</th>
+                                    <th>Confidence Score</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>img_001.jpg</td>
+                                    <td>Common Rust</td>
+                                    <td>Common Rust</td>
+                                    <td>0.994</td>
+                                </tr>
+                                <tr>
+                                    <td>img_002.jpg</td>
+                                    <td>Gray Leaf Spot</td>
+                                    <td>Gray Leaf Spot</td>
+                                    <td>0.978</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <section id="metrics" class="section metrics-section">
+                <div class="section-badge">Section 11</div>
+                <h2>Metrics Evaluation</h2>
+                <div class="card">
+                    <div class="metrics-grid">
+                        <div class="metric-calc">
+                            <h4>Accuracy</h4>
+                            <div class="formula">(TP + TN) / (TP + TN + FP + FN)</div>
+                            <p class="calc-example">Example: (95+90)/(95+90+5+10) = 92.5%</p>
+                        </div>
+                        <div class="metric-calc">
+                            <h4>Precision</h4>
+                            <div class="formula">TP / (TP + FP)</div>
+                            <p class="calc-example">Example: 95/(95+5) = 95%</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="results" class="section results-section">
+                <div class="section-badge">Section 12</div>
+                <h2>Result Analysis</h2>
+                <div class="card">
+                    <p>Comparative performance between the proposed model and state-of-the-art.</p>
+                    <div class="chart-container">
+                        <canvas id="resultsChart"></canvas>
+                    </div>
+                    <div class="table-container" style="margin-top: 2rem;">
+                        <span class="label">Algorithm Comparison</span>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Algorithm</th>
+                                    <th>Accuracy (%)</th>
+                                    <th>Precision (%)</th>
+                                    <th>Recall (%)</th>
+                                    <th>F1-Score (%)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>VGG16</td>
+                                    <td>92.5</td>
+                                    <td>91.2</td>
+                                    <td>92.1</td>
+                                    <td>91.6</td>
+                                </tr>
+                                <tr>
+                                    <td>ResNet50</td>
+                                    <td>94.1</td>
+                                    <td>93.5</td>
+                                    <td>93.8</td>
+                                    <td>93.6</td>
+                                </tr>
+                                <tr>
+                                    <td>MobileNetV2</td>
+                                    <td>91.8</td>
+                                    <td>90.9</td>
+                                    <td>91.5</td>
+                                    <td>91.2</td>
+                                </tr>
+                                <tr style="font-weight: bold; background-color: #f0f7ff;">
+                                    <td>Proposed (EfficientNet)</td>
+                                    <td>98.2</td>
+                                    <td>98.1</td>
+                                    <td>97.9</td>
+                                    <td>98.0</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="analysis-points">
+                        <ol>
+                            <li>Our model achieved 98.2% accuracy, surpassing VGG16 by 5.7%.</li>
+                            <li>Inference time was reduced to 42ms per image.</li>
+                            <li>F1-score remained stable across 9 out of 10 categories.</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <section id="conclusion" class="section conclusion-section">
+                <div class="section-badge">Section 13</div>
+                <h2>Conclusion & Future Scope</h2>
+                <div class="card">
+                    <p>Summarizing the findings and looking ahead.</p>
+                    <div class="example-box">
+                        <span class="label">Sample Conclusion:</span>
+                        <p>This study demonstrated that EfficientNet-B0 can be effectively repurposed
+                            for maize disease detection with high accuracy and low latency. Future work
+                            will focus on integrating edge computing for real-time offline notifications
+                            to farmers.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="references" class="section references-section">
+                <div class="section-badge">Section 14</div>
+                <h2>References</h2>
+                <div class="card">
+                    <ul class="ref-list">
+                        <li class="ref-item"><span class="ref-num">[1]</span> J. Smith, "Deep Learning
+                            in Agriculture," <i>Journal of Crop Science</i>, vol. 12, no. 3, pp. 45-56,
+                            2022.[Journal]</li>
+                        <li class="ref-item"><span class="ref-num">[2]</span> K. Zhang and L. Lee, "CNN
+                            for Disease Classification," <i>IEEE Access</i>, pp. 1234-1245, 2023.</li>
+                        <li class="ref-item"><span class="ref-num">[3]</span> A. Gupta et al., "Mobile
+                            Vision for Plant Health," <i>Agriculture Technology Review</i>, vol. 8, pp. 12-20, 2024.
+                        </li>
+                        <li class="ref-item"><span class="ref-num">[4]</span> I. Goodfellow, Y. Bengio, and A.
+                            Courville, <i>Deep Learning</i>. MIT Press, 2016. [Book]</li>
+                        <li class="ref-item"><span class="ref-num">[5]</span> R. Kumar, "Edge AI in Smart Farming," in
+                            <i>Proceedings of the International Conference on Robotics and Automation (ICRA)</i>, 2023,
+                            pp. 450-455. [Conference Paper]
+                        </li>
+                        <li class="ref-item"><span class="ref-num">[6]</span> Food and Agriculture Organization (FAO),
+                            "Digital Agriculture Report 2024," [Online]. Available:
+                            https://www.fao.org/digital-agri-report. [Accessed: Feb. 22, 2026]. [URL/Online Report]</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
